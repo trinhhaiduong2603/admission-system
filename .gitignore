@@ -1,0 +1,54 @@
+# Vendor dependencies
+/vendor/
+
+# Node modules
+/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+/logs/*.log
+*.log
+
+# Uploads (có thể giữ thư mục nhưng loại file bên trong)
+/uploads/applications/*
+/uploads/documents/*
+!uploads/applications/.gitkeep
+!uploads/documents/.gitkeep
+
+# Database files (nếu bạn dùng SQLite local)
+*.db
+*.sqlite
+*.sqlite3
+database.sqlite
+
+# Build files
+/public/build/*
+/public/hot
+
+# Cache
+/bootstrap/cache/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# Composer lock (tùy chọn - nên giữ trong project thực tế)
+# composer.lock
+
+# Package lock
+# package-lock.json
